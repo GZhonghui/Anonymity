@@ -26,6 +26,8 @@
 - claude-code
 - rclone
 - ~~pdf2svg~~
+- onlyoffice
+- aria2
 
 ## Node
 - pnpm

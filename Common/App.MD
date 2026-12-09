@@ -1,4 +1,5 @@
 ## Dev
+- Zed
 - Multipass
 - Visual Studio Code
 - CMake
